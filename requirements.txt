@@ -1,0 +1,6 @@
+wheel
+pandas
+pandas-stubs
+pdfplumber
+openpyxl
+python-dotenv
